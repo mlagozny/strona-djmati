@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DJ Mati – Twój DJ i wodzirej</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="DJ Mati – elegancka oprawa muzyczna imprez okolicznościowych, wesel, eventów firmowych, urodzin i studniówek. Twój DJ i wodzirej."
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, sans-serif;
+        background: #050505;
+        color: #f7f7f7;
+        line-height: 1.6;
+        scroll-behavior: smooth;
+      }
+      img {
+        max-width: 100%;
+        display: block;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      :root {
+        --gold: #d6a849;
+        --gold-soft: #f1c976;
+        --bg-dark: #050505;
+        --bg-section: #111111;
+        --text-muted: #c5c5c5;
+        --border-subtle: rgba(214, 168, 73, 0.2);
+        --shadow-card: 0 18px 40px rgba(0, 0, 0, 0.6);
+        --radius-lg: 18px;
+        --radius-full: 999px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
+      section {
+        padding: 4.5rem 0;
+      }
+      @media (min-width: 992px) {
+        section {
+          padding: 5.5rem 0;
+        }
+      }
+
+      .section-heading {
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        font-size: 0.82rem;
+        color: var(--gold-soft);
+        margin-bottom: 0.75rem;
+      }
+      .section-title {
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+      .section-lead {
+        max-width: 640px;
+        color: var(--text-muted);
+        font-size: 0.98rem;
+      }
+
+      /* NAV */
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        backdrop-filter: blur(18px);
+        background: linear-gradient(
+          to bottom,
+          rgba(5, 5, 5, 0.96),
+          rgba(5, 5, 5, 0.86),
+          transparent
+        );
+        border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      }
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+        padding: 0.85rem 1.5rem;
+        max-width: 1120px;
+        margin: 0 auto;
+      }
+      .nav-brand {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+      .nav-logo-mark {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        border: 1px solid rgba(214, 168, 73, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        color: var(--gold-soft);
+      }
+      .nav-brand-text {
+        font-size: 0.9rem;
+        line-height: 1.1;
+      }
+      .nav-brand-text strong {
+        font-weight: 600;
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 1.3rem;
+        font-size: 0.9rem;
+      }
+      .nav-links a {
+        color: var(--text-muted);
+        position: relative;
+        padding-bottom: 0.2rem;
+      }
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 1px;
+        background: linear-gradient(90deg, var(--gold), var(--gold-soft));
+        transition: width 0.2s ease-out;
+      }
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+      .nav-cta {
+        padding: 0.55rem 1rem;
+        border-radius: var(--radius-full);
+        border: 1px solid rgba(214, 168, 73, 0.7);
+        font-size: 0.85rem;
+        color: var(--gold-soft);
+        background: radial-gradient(
+          circle at top left,
+          rgba(214, 168, 73, 0.24),
+          transparent 55%
+        );
+      }
+      @media (max-width: 720px) {
+        .nav-inner {
+          padding-inline: 1rem;
+        }
+        .nav-links {
+          display: none;
+        }
+      }
+
+      /* HERO */
+      .hero {
+        padding-top: 4.5rem;
+        padding-bottom: 4.5rem;
+        background: radial-gradient(
+            circle at top left,
+            rgba(214, 168, 73, 0.16),
+            transparent 55%
+          ),
+          radial-gradient(
+            circle at bottom right,
+            rgba(214, 168, 73, 0.08),
+            transparent 55%
+          );
+      }
+      .hero-inner {
+        display: grid;
+        gap: 3rem;
+        align-items: center;
+      }
+      @media (min-width: 900px) {
+        .hero-inner {
+          grid-template-columns: 1.3fr 1fr;
+        }
+      }
+      .hero-kicker {
+        text-transform: uppercase;
+        letter-spacing: 0.22em;
+        font-size: 0.8rem;
+        color: var(--gold-soft);
+        margin-bottom: 0.75rem;
+      }
+      .hero-title {
+        font-size: clamp(2.4rem, 4vw, 3.1rem);
+        font-weight: 600;
+        margin-bottom: 0.9rem;
+      }
+      .hero-tagline {
+        font-size: 1rem;
+        color: var(--text-muted);
+        margin-bottom: 1.6rem;
+      }
+      .hero-highlight {
+        color: var(--gold-soft);
+      }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.9rem;
+        align-items: center;
+        margin-bottom: 1.9rem;
+      }
+      .btn-primary {
+        padding: 0.85rem 1.6rem;
+        border-radius: var(--radius-full);
+        border: none;
+        cursor: pointer;
+        background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+        color: #0b0b0b;
+        font-weight: 600;
+        font-size: 0.95rem;
+        box-shadow: var(--shadow-card);
+      }
+      .btn-ghost {
+        padding: 0.8rem 1.4rem;
+        border-radius: var(--radius-full);
+        border: 1px solid rgba(214, 168, 73, 0.6);
+        background: transparent;
+        color: var(--gold-soft);
+        font-size: 0.9rem;
+        cursor: pointer;
+      }
+      .hero-note {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+      }
+      .hero-note span {
+        color: var(--gold-soft);
+      }
+
+      .hero-logo-card {
+        max-width: 420px;
+        margin-inline: auto;
+        border-radius: 26px;
+        background: radial-gradient(
+            circle at top,
+            rgba(214, 168, 73, 0.18),
+            transparent 55%
+          ),
+          #050505;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        padding: 1.8rem 1.8rem 1.5rem;
+        box-shadow: var(--shadow-card);
+      }
+      .hero-logo-wrap {
+        border-radius: 22px;
+        background: #050505;
+        padding: 1.4rem 1.4rem 1.1rem;
+        border: 1px solid rgba(214, 168, 73, 0.32);
+      }
+      .hero-logo-caption {
+        margin-top: 0.9rem;
+        font-size: 0.8rem;
+        text-align: center;
+        color: var(--text-muted);
+      }
+
+      /* ABOUT */
+      .about-grid {
+        display: grid;
+        gap: 2rem;
+        align-items: start;
+      }
+      @media (min-width: 900px) {
+        .about-grid {
+          grid-template-columns: 1.4fr 1fr;
+        }
+      }
+      .about-text {
+        font-size: 0.98rem;
+        color: var(--text-muted);
+      }
+      .about-text p + p {
+        margin-top: 0.9rem;
+      }
+      .about-card {
+        padding: 1.5rem 1.6rem;
+        border-radius: var(--radius-lg);
+        background: var(--bg-section);
+        border: 1px solid var(--border-subtle);
+      }
+      .about-label {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        color: var(--gold-soft);
+        margin-bottom: 0.5rem;
+      }
+      .about-list {
+        list-style: none;
+        font-size: 0.92rem;
+        color: var(--text-muted);
+      }
+      .about-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.55rem;
+        margin-bottom: 0.5rem;
+      }
+      .about-bullet {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        margin-top: 0.4rem;
+        background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+      }
+
+      /* SERVICES */
+      .services {
+        background: #060606;
+        border-top: 1px solid rgba(255, 255, 255, 0.04);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      }
+      .services-grid {
+        margin-top: 2rem;
+        display: grid;
+        gap: 1.5rem;
+      }
+      @media (min-width: 720px) {
+        .services-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+      .service-card {
+        background: var(--bg-section);
+        border-radius: var(--radius-lg);
+        padding: 1.4rem 1.3rem 1.3rem;
+        border: 1px solid rgba(255, 255, 255, 0.04);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+        position: relative;
+        overflow: hidden;
+      }
+      .service-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at top left,
+          rgba(214, 168, 73, 0.18),
+          transparent 55%
+        );
+        opacity: 0;
+        transition: opacity 0.2s ease-out;
+      }
+      .service-card:hover::before {
+        opacity: 1;
+      }
+      .service-title {
+        position: relative;
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        color: #f8f5eb;
+      }
+      .service-tag {
+        position: relative;
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        color: var(--gold-soft);
+        margin-bottom: 0.4rem;
+      }
+      .service-desc {
+        position: relative;
+        font-size: 0.9rem;
+        color: var(--text-muted);
+      }
+
+      /* TESTIMONIALS */
+      .testimonials-grid {
+        margin-top: 2rem;
+        display: grid;
+        gap: 1.3rem;
+      }
+      @media (min-width: 720px) {
+        .testimonials-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      .testimonial {
+        background: var(--bg-section);
+        border-radius: var(--radius-lg);
+        padding: 1.4rem 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.04);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+        font-size: 0.92rem;
+      }
+      .testimonial p {
+        color: var(--text-muted);
+      }
+      .testimonial-footer {
+        margin-top: 0.9rem;
+        font-size: 0.85rem;
+        color: var(--gold-soft);
+      }
+
+      /* GALLERY */
+      .gallery {
+        background: #050505;
+      }
+      .gallery-grid {
+        margin-top: 2rem;
+        display: grid;
+        gap: 1rem;
+      }
+      @media (min-width: 720px) {
+        .gallery-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+      }
+      .gallery-item {
+        position: relative;
+        border-radius: 16px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.7);
+        background: #020202;
+      }
+      .gallery-item img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.35s ease-out, opacity 0.35s ease-out;
+      }
+      .gallery-item::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at top,
+          rgba(214, 168, 73, 0.32),
+          transparent 55%
+        );
+        opacity: 0;
+        transition: opacity 0.3s ease-out;
+      }
+      .gallery-item:hover img {
+        transform: scale(1.05);
+        opacity: 0.9;
+      }
+      .gallery-item:hover::after {
+        opacity: 1;
+      }
+      .gallery-caption {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 0.55rem 0.7rem 0.65rem;
+        font-size: 0.8rem;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.78), transparent);
+        color: #f7f7f7;
+      }
+
+      /* CONTACT */
+      .contact {
+        background: radial-gradient(
+            circle at top right,
+            rgba(214, 168, 73, 0.16),
+            transparent 60%
+          ),
+          #050505;
+      }
+      .contact-grid {
+        margin-top: 2rem;
+        display: grid;
+        gap: 2rem;
+      }
+      @media (min-width: 900px) {
+        .contact-grid {
+          grid-template-columns: 1.1fr 1.1fr;
+        }
+      }
+      .contact-card {
+        background: var(--bg-section);
+        border-radius: var(--radius-lg);
+        padding: 1.6rem 1.7rem;
+        border: 1px solid var(--border-subtle);
+        box-shadow: var(--shadow-card);
+      }
+      .contact-label {
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        color: var(--gold-soft);
+        margin-bottom: 0.4rem;
+      }
+      .contact-list {
+        list-style: none;
+        font-size: 0.95rem;
+        color: var(--text-muted);
+      }
+      .contact-list li + li {
+        margin-top: 0.5rem;
+      }
+      .contact-list strong {
+        color: #f8f5eb;
+        font-weight: 500;
+      }
+      .contact-socials {
+        display: flex;
+        gap: 0.7rem;
+        margin-top: 0.8rem;
+        font-size: 0.88rem;
+      }
+      .chip {
+        padding: 0.26rem 0.7rem;
+        border-radius: var(--radius-full);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        color: var(--text-muted);
+        font-size: 0.82rem;
+      }
+
+      .form-grid {
+        display: grid;
+        gap: 0.9rem;
+      }
+      .field-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+        font-size: 0.86rem;
+      }
+      .field-label {
+        color: #f8f5eb;
+      }
+      .field-label span {
+        color: var(--gold-soft);
+      }
+      .field-input,
+      .field-textarea,
+      .field-select {
+        background: #050505;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 0.6rem 0.7rem;
+        color: #f7f7f7;
+        font-size: 0.9rem;
+        outline: none;
+      }
+      .field-input:focus,
+      .field-textarea:focus,
+      .field-select:focus {
+        border-color: rgba(214, 168, 73, 0.8);
+        box-shadow: 0 0 0 1px rgba(214, 168, 73, 0.4);
+      }
+      .field-textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+      .form-footer {
+        margin-top: 0.6rem;
+        font-size: 0.8rem;
+        color: var(--text-muted);
+      }
+      .btn-submit {
+        margin-top: 0.8rem;
+        padding: 0.8rem 1.4rem;
+        width: 100%;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+        color: #0b0b0b;
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+
+      footer {
+        border-top: 1px solid rgba(255, 255, 255, 0.04);
+        padding: 1.4rem 0 1.8rem;
+        font-size: 0.8rem;
+        color: var(--text-muted);
+      }
+      .footer-inner {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        justify-content: space-between;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <header class="nav">
+      <div class="nav-inner">
+        <div class="nav-brand">
+          <div class="nav-logo-mark">DJ</div>
+          <div class="nav-brand-text">
+            <strong>DJ Mati</strong><br />
+            <span style="font-size: 0.8rem; color: var(--text-muted)">
+              DJ &amp; wodzirej
+            </span>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#o-mnie">O mnie</a>
+          <a href="#oferta">Oferta</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+        <a href="#kontakt" class="nav-cta">Zapytaj o termin</a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner" style="display: grid">
+          <style>
+            @media (max-width: 720px) {
+              .hero-inner {
+                display: flex;
+                flex-direction: column;
+              }
+              .hero-inner > aside.hero-logo-card {
+                order: -1;
+              }
+            }
+          </style>
+          <div>
+            <div class="hero-kicker">DJ &amp; wodzirej</div>
+            <h1 class="hero-title">DJ Mati – profesjonalna oprawa muzyczna</h1>
+            <p class="hero-tagline">
+              „Twoje wydarzenie. Twój styl. Moja muzyka —
+              <span class="hero-highlight">DJ Mati, Twój DJ i wodzirej.</span>”
+            </p>
+            <p class="hero-tagline">
+              Tworzę oprawę muzyczną wydarzeń, które zostają w pamięci na długo.
+              Każdą imprezę przygotowuję indywidualnie, dbając o detale, dobór
+              utworów i atmosferę na parkiecie.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#kontakt">
+                <button class="btn-primary">Sprawdź dostępność terminu</button>
+              </a>
+              <a href="#oferta">
+                <button class="btn-ghost">
+                  Zobacz, jakie imprezy prowadzę
+                </button>
+              </a>
+            </div>
+
+            <p class="hero-note">
+              <span>Styl muzyczny dopasowuję</span> do charakteru imprezy i
+              oczekiwań klientów, korzystając z profesjonalnego sprzętu
+              nagłośnieniowego.
+            </p>
+          </div>
+
+          <aside
+            class="hero-logo-card"
+            style="margin-inline: auto; text-align: center"
+          >
+            <div class="hero-logo-wrap" style="margin-inline: auto">
+              <img
+                src="img/logo-dj-mati.png"
+                alt="Logo DJ Mati"
+                style="margin-inline: auto"
+              />
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="o-mnie">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <div class="section-heading">O mnie</div>
+            <h2 class="section-title">DJ, który łączy elegancję z energią</h2>
+            <div class="about-text">
+              <p>
+                Jako DJ Mati tworzę muzyczną oprawę wydarzeń, które pozostają w
+                pamięci na długo. Każdą imprezę przygotowuję z dbałością o
+                detale, dopasowując repertuar do charakteru uroczystości i
+                oczekiwań gości.
+              </p>
+              <p>
+                Korzystam z profesjonalnego, niezawodnego sprzętu, dzięki czemu
+                mogę zapewnić wysoką jakość dźwięku oraz elegancką oprawę
+                każdego wydarzenia. Muzyka to nie tylko moja praca — to pasja,
+                którą dzielę się z gośćmi, tworząc wyjątkowy klimat.
+              </p>
+            </div>
+          </div>
+
+          <aside class="about-card">
+            <div class="about-label">W skrócie</div>
+            <ul class="about-list">
+              <li>
+                <span class="about-bullet"></span>
+                <span
+                  >Imprezy dopasowane do stylu gospodarzy i charakteru
+                  wydarzenia.</span
+                >
+              </li>
+              <li>
+                <span class="about-bullet"></span>
+                <span
+                  >Elastyczny repertuar – od klasyki po najnowsze hity.</span
+                >
+              </li>
+              <li>
+                <span class="about-bullet"></span>
+                <span
+                  >Profesjonalny sprzęt nagłośnieniowy i oświetleniowy.</span
+                >
+              </li>
+              <li>
+                <span class="about-bullet"></span>
+                <span>Możliwość prowadzenia imprezy jako DJ i wodzirej.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="oferta" class="services">
+      <div class="container">
+        <div class="section-heading">Oferta</div>
+        <h2 class="section-title">Jakie imprezy prowadzę</h2>
+        <p class="section-lead">
+          Styl muzyczny dostosowuję do charakteru imprezy oraz oczekiwań
+          organizatorów i gości – od kameralnych uroczystości po duże, całonocne
+          przyjęcia.
+        </p>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-tag">Wydarzenia</div>
+            <h3 class="service-title">Wesela</h3>
+            <p class="service-desc">
+              Tworzę wyjątkową oprawę muzyczną przyjęć weselnych, dopasowując
+              repertuar do charakteru uroczystości i bawiąc gości na każdym
+              etapie wydarzenia.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-tag">Biznes</div>
+            <h3 class="service-title">Eventy firmowe</h3>
+            <p class="service-desc">
+              Profesjonalna muzyka i prowadzenie, które podkreślają rangę
+              spotkania oraz budują atmosferę sprzyjającą integracji i dobrej
+              zabawie.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-tag">Świętowanie</div>
+            <h3 class="service-title">Urodziny i jubileusze</h3>
+            <p class="service-desc">
+              Oprawa muzyczna dopasowana do stylu i nastroju imprezy — od
+              kameralnych uroczystości po duże, energiczne przyjęcia.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-tag">Młodzież</div>
+            <h3 class="service-title">Studniówki</h3>
+            <p class="service-desc">
+              Dynamiczny i nowoczesny repertuar, który rozkręca parkiet i tworzy
+              niezapomniane wspomnienia dla całej klasy.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-tag">Okazje</div>
+            <h3 class="service-title">Imprezy okolicznościowe</h3>
+            <p class="service-desc">
+              Muzyka dobrana indywidualnie do wydarzenia — elegancka, energiczna
+              lub mieszana — zawsze zgodna z oczekiwaniami organizatorów i
+              gości.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-tag">Dodatkowo</div>
+            <h3 class="service-title">Prowadzenie jako wodzirej</h3>
+            <p class="service-desc">
+              Prowadzenie zabaw, animacji i zapowiedzi w dobrym guście, bez
+              przesady – z szacunkiem do gości i gospodarzy.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="galeria" class="gallery">
+      <div class="container">
+        <div class="section-heading">Galeria</div>
+        <h2 class="section-title">Z parkietu i stanowiska DJ</h2>
+        <p class="section-lead">
+          Kilka ujęć z imprez, które miałem przyjemność prowadzić – parkiet w
+          ruchu, światła, stanowisko DJ i atmosfera, którą tworzę razem z
+          gośćmi.
+        </p>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img
+              src="img/gallery-1.jpg"
+              alt="Roztańczony parkiet podczas wesela"
+            />
+            <figcaption class="gallery-caption">
+              
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="img/gallery-2.jpg" alt="Stanowisko DJ z oświetleniem" />
+            <figcaption class="gallery-caption">
+              
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery-3.jpg"
+              alt="Impreza firmowa z efektami świetlnymi"
+            />
+            <figcaption class="gallery-caption">
+              
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery-4.jpg"
+              alt="Zabawa podczas imprezy okolicznościowej"
+            />
+            <figcaption class="gallery-caption">
+             
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/gallery-5.jpg"
+              alt="Studniówka z młodzieżą na parkiecie"
+            />
+            <figcaption class="gallery-caption">
+              
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="img/gallery-6.jpg" alt="Detal sprzętu DJ-skiego" />
+            <figcaption class="gallery-caption">
+              
+            </figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="img/gallery-7.jpg" alt="Stanowisko DJ z oświetleniem" />
+            <figcaption class="gallery-caption">
+              
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="img/gallery-8.jpg" alt="Stanowisko DJ z oświetleniem" />
+            <figcaption class="gallery-caption">
+              
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="img/gallery-9.jpg" alt="Stanowisko DJ z oświetleniem" />
+            <figcaption class="gallery-caption">
+              
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="kontakt" class="contact">
+      <div class="container">
+        <div class="section-heading">Kontakt</div>
+        <h2 class="section-title">Zapytaj o dostępność terminu</h2>
+        <p class="section-lead">
+          Napisz kilka słów o swoim wydarzeniu – odpowiem, czy termin jest wolny
+          i przygotuję propozycję dopasowaną do Twoich potrzeb.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-label">Dane kontaktowe</div>
+            <ul class="contact-list">
+              <li>
+                <strong>E-mail:</strong>
+                <a href="mailto:kontakt.djmati@gmail.com"
+                  >kontakt.djmati@gmail.com</a
+                >
+              </li>
+              <li>
+                <strong>Telefon:</strong>
+                <a href="tel:+48880309062">+48 880 309 062</a>
+              </li>
+            </ul>
+
+            <div
+              style="
+                margin-top: 1.1rem;
+                font-size: 0.85rem;
+                color: var(--text-muted);
+              "
+            >
+              W treści wiadomości podaj proszę <strong>datę wydarzenia</strong>,
+              <strong>rodzaj imprezy</strong> oraz przybliżoną
+              <strong>lokalizację</strong>.
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <!-- FORMULARZ FORMSPREE -->
+            <form
+              class="form-grid"
+              action="https://formspree.io/f/mgvrgnyn"
+              method="POST"
+            >
+              <!-- honeypot (anty-spam) -->
+              <input type="text" name="_gotcha" style="display: none" />
+
+              <input
+                type="hidden"
+                name="_subject"
+                value="Zapytanie o termin - DJ Mati"
+              />
+              <input type="hidden" name="_language" value="pl" />
+
+              <div class="field-group">
+                <label class="field-label"
+                  >Imię i nazwisko <span>*</span></label
+                >
+                <input type="text" class="field-input" name="name" required />
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">E-mail <span>*</span></label>
+                <input type="email" class="field-input" name="email" required />
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">Data wydarzenia</label>
+                <input type="date" class="field-input" name="date" />
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">Rodzaj imprezy</label>
+                <select class="field-select" name="event_type">
+                  <option value="">Wybierz z listy</option>
+                  <option>Wesele</option>
+                  <option>Event firmowy</option>
+                  <option>Urodziny / jubileusz</option>
+                  <option>Studniówka</option>
+                  <option>Inna impreza okolicznościowa</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">Wiadomość</label>
+                <textarea
+                  class="field-textarea"
+                  name="message"
+                  placeholder="Kilka słów o wydarzeniu, liczbie gości, miejscu, planowanych godzinach..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit">Wyślij zapytanie</button>
+              <p class="form-footer">
+                Wiadomość zostanie wysłana bezpośrednio na adres
+                <strong>kontakt.djmati@gmail.com</strong>. Po wysłaniu możesz
+                zobaczyć stronę potwierdzenia od Formspree.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <span
+          >© <span id="year"></span> DJ Mati. Wszystkie prawa zastrzeżone.</span
+        >
+        <span>Muzyka, która tworzy wspomnienia.</span>
+      </div>
+    </footer>
+
+    <script>
+      // Rok w stopce
+      document.getElementById("year").textContent = new Date()
+        .getFullYear()
+        .toString();
+    </script>
+  </body>
+</html>
